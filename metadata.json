@@ -1,0 +1,6 @@
+{
+  "name": "Coloroox Pro",
+  "description": "全領域專業級設計、色彩風格萃取、點陣插畫、向量設計、非破壞性特效與出版排版創作軟體。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
